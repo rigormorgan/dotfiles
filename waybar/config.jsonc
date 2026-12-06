@@ -1,0 +1,16 @@
+{
+    "layer": "top",
+    "modules-left": ["mango/workspaces", "mango/mode"],
+    "modules-center": ["mango/window"],
+    "modules-right": ["battery", "clock"],
+    "mango/window": {
+        "max-length": 50
+    },
+    "battery": {
+        "format": "{capacity}% {icon}",
+        "format-icons": ["", "", "", "", ""]
+    },
+    "clock": {
+        "format-alt": "{:%a, %d. %b  %H:%M}"
+    }
+}
