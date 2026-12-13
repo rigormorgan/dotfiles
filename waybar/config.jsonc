@@ -1,8 +1,19 @@
 {
     "layer": "top",
-    "modules-left": ["mango/workspaces", "mango/mode"],
-    "modules-center": ["mango/window"],
-    "modules-right": ["battery", "clock"],
+    "modules-left": ["mango/workspaces"],
+    "modules-center": ["mango/window"], 
+    "modules-right": ["tray", "clock"],
+    "tray": {
+        "icon-size": 16,
+        "spacing": 10
+    },
+    "wlr/taskbar": {
+	"format": "{icon}",
+	"icon-size": 16,
+	"tooltip-format": "{title}",
+	"on-click": "activate",
+	"on-click-middle": "close"
+    },
     "mango/window": {
         "max-length": 50
     },
@@ -14,3 +25,4 @@
         "format-alt": "{:%a, %d. %b  %H:%M}"
     }
 }
+

@@ -55,6 +55,12 @@ tooltip label {
     background-color: #26A65B;
 }
 
+#tray {
+    padding: 0 6px;
+    margin: 0;
+    background-color: #64727d;
+ }
+
 @keyframes blink {
     to {
         background-color: #ffffff;
