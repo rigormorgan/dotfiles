@@ -2,7 +2,8 @@
     "layer": "top",
     "modules-left": ["mango/workspaces"],
     "modules-center": ["mango/window"], 
-    "modules-right": ["tray", "clock"],
+//  laptop    "modules-right": ["tray","wifi","battery", "clock"],
+    "modules-right": ["tray","wifi","clock"],
     "tray": {
         "icon-size": 16,
         "spacing": 10
