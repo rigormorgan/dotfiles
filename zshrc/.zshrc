@@ -17,6 +17,7 @@ PROMPT='%F{#ffb5c0}%n%f@%F{#89cff0}%m%f %# %~ => '
 
 # Useful alias'
 alias ls='ls --color -p'
+alias ssh='export TERM=xterm-256color; ssh'
 # Fun alias'
 alias fetch='fetch --box '
 alias ddg='w3m https://www.duckduckgo.org'
