@@ -77,3 +77,8 @@ tooltip label {
     animation-iteration-count: infinite;
     animation-direction: alternate;
 }
+
+#mpris {
+    padding-right: 6;
+    padding-left: 6;
+}
