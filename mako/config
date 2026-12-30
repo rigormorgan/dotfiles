@@ -1,0 +1,6 @@
+background-color=#111111
+text-color=#ffffff
+width=300
+height=100
+border-radius=4
+default-timeout=5000
